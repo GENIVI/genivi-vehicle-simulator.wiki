@@ -6,7 +6,7 @@ The project was created with Unity 5.3.4 and runs on Windows 10 (64 bit). To dow
 Note: there are multiple versions of Unity. Please familiarize yourself with their licensing requirements and download the version of unity which best applies to your organization. While Unity and Windows have proprietary licenses, all of the software code in the GVS project itself is open source licensed. Additionally, while there is a Beta version of the unity editor available on Linux, additional development would be required to create a functioning Linux project (has not been tested). 
  
 ##Who are the maintainers of the GVS project?
-Daniel Schambach (daniel@elementsgroup.com)
+Daniel Schambach daniel@elementsgroup.com
 
 James Bennett jbennet9@jaguarlandrover.com
 
