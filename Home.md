@@ -14,13 +14,21 @@ James Bennett jbennet9@jaguarlandrover.com
 ##System Requirements
 ###Simulator PC
 CPU – 5th Generation Core i7 GPU
+
 GPU - Single GTX 980 Ti, GTX Titan, or Quadro K6000
+
 RAM – 12 GB
+
 Motherboard - ASUS X99 E WS
+
 Operating System - Windows 10
+
 Networking - 10/100/1000 Ethernet adapter
+
 Instrument Cluster PC
+
 Operating System - Windows 10
+
 Networking - 10/100/1000 Ethernet adapter
 
 
