@@ -36,7 +36,8 @@ Networking - 10/100/1000 Ethernet adapter
 ###Developers
 The repository can be cloned here. However, if you plan on developing within the Unity Editor itself, it is recommended that you fork this repository and develop from within your fork. 
 Click here for additional repository information.
-End Users
+
+###End Users
 This project is in a very early stage of release. In the near future, End Users may download binaries of the application here (URL TK). Several builds have been created for various hardware configurations. They are:
 One 1920 x 1080 Monitors
 Two 1920 x 1080 Monitors (total resolution 3840x1080)
