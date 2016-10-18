@@ -23,22 +23,23 @@ Motherboard - ASUS X99 E WS
 
 Operating System - Windows 10
 
-Networking - 10/100/1000 Ethernet adapter
 
-Instrument Cluster PC
+###Instrument Cluster PC
 
-Operating System - Windows 10
+CPU - Intel Core i5 or better
 
-Networking - 10/100/1000 Ethernet adapter
+OS - Windows 10
+
+GPU - Integrated Graphics are sufficient
 
 
 ##Getting Started
 ###Developers
-The repository can be cloned here. However, if you plan on developing within the Unity Editor itself, it is recommended that you fork this repository and develop from within your fork. 
-Click here for additional repository information.
+The repository can be cloned [here](https://github.com/GENIVI/genivi-vehicle-simulator). However, if you plan on developing within the Unity Editor itself, it is recommended that you fork this repository and develop from within your fork. 
+
 
 ###End Users
-This project is in a very early stage of release. In the near future, End Users may download binaries of the application here (URL TK). Several builds have been created for various hardware configurations. They are:
+This project is in a very early stage of release. In the near future, End Users may download binaries of the application here (URL TK). Several builds will been created for various hardware configurations. They are:
 One 1920 x 1080 Monitors
 Two 1920 x 1080 Monitors (total resolution 3840x1080)
 Three 1920 x 1080 Monitors (total resolution 5760x1080)
