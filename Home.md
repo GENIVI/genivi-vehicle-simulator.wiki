@@ -35,7 +35,7 @@ GPU - Integrated Graphics are sufficient
 
 ##Getting Started
 ###Developers
-The repository can be cloned [here](https://github.com/GENIVI/genivi-vehicle-simulator). However, if you plan on developing within the Unity Editor itself, it is recommended that you fork this repository and develop from within your fork. 
+The repository can be cloned [here](https://github.com/GENIVI/genivi-vehicle-simulator). However, if you plan on developing within the Unity Editor itself, it is recommended that you fork this repository and develop from within your fork. _Note, the project uses LFS, so users will need to enable LFS for Git._ It can be helpful to use [windows credential manager](https://blogs.msdn.microsoft.com/visualstudioalm/2015/12/08/announcing-the-git-credential-manager-for-windows-1-0/) to configure permissions, etc. 
 
 
 ###End Users
