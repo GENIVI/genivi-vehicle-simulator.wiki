@@ -1,13 +1,13 @@
 # INPUT
 
-##Steering Controls
+## Steering Controls
 The application has been tested with several steering wheel systems (Logitech G27, LeoBodnar SimSteering, Thrustmaster). Input is managed via DirectInput and as such other wheels should work with some minor modifications to InputController scripts. Keyboard input (arrow keys) is also available (press z to toggle between wheel and keyboard input).
 
 
-##Admin Controls
+## Admin Controls
 Admin Panel - Press F1 to toggle display of the Admin Panel. The Admin Panel has different controls in the vehicle select scene and driving scenes. Most controls are self explanatory. 
 
-##Vehicle Select Screen Keyboard Shortcuts
+## Vehicle Select Screen Keyboard Shortcuts
 Keyboard shortcuts have been added for quick vehicle and scene selection. 
 Letters are used for vehicles
 A - XE
